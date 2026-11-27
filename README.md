@@ -189,7 +189,7 @@ JPEG 质量 80 起、超过 900 KB 逐级降质，最后转成 `data:image/jpeg;
 
 ## 许可证
 
-[GNU General Public License v3.0](LICENSE) © 2026 BEAVER-awa · [github.com/BEAVER-awa](https://github.com/BEAVER-awa)
+[GNU General Public License v3.0](LICENSE) © 2026 BEAVER-fishcake · [github.com/BEAVER-fishcake](https://github.com/BEAVER-fishcake)
 
 本程序是自由软件：你可以依据自由软件基金会发布的 GNU 通用公共许可证第 3 版（或你选择的任何更新版本）的条款重新发布和/或修改它。
 
