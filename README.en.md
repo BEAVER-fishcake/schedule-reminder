@@ -184,7 +184,7 @@ Image processing: read the dimensions to compute a sampling rate before decoding
 
 ## License
 
-[GNU General Public License v3.0](LICENSE) © 2026 BEAVER-awa · [github.com/BEAVER-awa](https://github.com/BEAVER-awa)
+[GNU General Public License v3.0](LICENSE) © 2026 BEAVER-fishcake · [github.com/BEAVER-fishcake](https://github.com/BEAVER-fishcake)
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
